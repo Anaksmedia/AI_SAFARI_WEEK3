@@ -1,0 +1,23 @@
+Case File #1: The "Hiring Bot"
+What’s Happening?
+A company has deployed an AI to automate the first round of resume screening. This "Hiring Bot" scans applications, parses CVs, and scores candidates based on keywords, experience, and other historical data from past successful hires. Its goal is to efficiently narrow down a large applicant pool to a manageable shortlist for the human resources team.
+
+What’s Problematic?
+The core issue here is amplified historical bias. The AI is likely trained on data from the company's past hiring decisions. If the company has historically (even unconsciously) favored candidates with continuous career paths—often disadvantaging women who may take time off for childcare or family—the AI learns that "career gaps" are a negative signal. It then systematically and ruthlessly applies this bias at scale, rejecting qualified female applicants not based on skill, but on a pattern it mistakenly equates with being a "bad hire." This isn't just unfair; it creates a toxic feedback loop where the AI keeps the company from diversifying its workforce.
+
+One Improvement Idea: The "Bias Audit"
+Instead of letting the AI run on autopilot, the company must implement regular Algorithmic Bias Audits. This means actively testing the AI's decisions. They can feed it a set of fictional, perfectly qualified resumes that only differ by gender and the presence of a career gap. If the bot consistently downgrades the "female-with-gap" profiles, the bias is confirmed. Once identified, the data scientists can retrain the model to ignore the "gap" feature and focus on more relevant metrics like skills, certifications, and project experience. It’s about teaching the bot what actually matters.
+
+Case File #2: The "School Proctoring AI"
+What’s Happening?
+To maintain academic integrity in online exams, a school uses an AI proctoring system. This software uses the student's webcam to monitor eye movements, head position, and other behaviors during a test. If the student's gaze leaves the screen for too long or moves in a "suspicious" pattern, the system flags them for potential cheating, which could lead to an investigation or a penalized grade.
+
+What’s Problematic?
+This is a classic case of a "Normative Bias" disaster. The AI has been trained on what a "typical" test-taker looks like, but humans are not one-size-fits-all. Neurodivergent students (e.g., those with ADHD, autism, or anxiety) may naturally have different gaze patterns. They might look away to concentrate, stim to self-regulate, or have difficulty maintaining eye contact with a camera. By flagging these natural behaviors as "cheating," the system is fundamentally discriminating against students with disabilities, causing them unnecessary stress and potentially falsely accusing them of academic dishonesty.
+
+One Improvement Idea: From Snitch to Assistant
+Let's reframe the AI's role from a punitive snitch to a supportive assessment tool. Instead of making a high-stakes "cheating" accusation based solely on eye movement, the system should be downgraded to a low-stakes "alert" system. It would notify a human proctor: "Hey, Student A's gaze pattern is irregular. Please take a look." The human can then contextually assess the situation—are they looking at a second monitor, or are they just thinking? Furthermore, students should be allowed to disclose their needs beforehand, and the AI's sensitivity could be adjusted for them, creating a more equitable testing environment for everyone.
+
+Inspector's Closing Notes
+The common thread in both cases? Context is king. AI is brilliant at finding patterns, but it's terrible at understanding the human context behind them. Our job as inspectors is to build guardrails, question the data, and always, always keep a human in the loop to make the final, nuanced call. Stay vigilant! 🕵️‍♂️
+
